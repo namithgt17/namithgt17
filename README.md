@@ -1,22 +1,12 @@
+<p align="center">
+  <img src="assets/moonlit-sea.gif" alt="Moonlit Sea, animated ASCII art" width="720">
+</p>
 
+<h1 align="center">my-project</h1>
 
-<!--
-**namithgt17/namithgt17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/github/license/you/my-project" alt="License">
+  <img src="https://img.shields.io/github/stars/you/my-project" alt="Stars">
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namithgt17/namithgt17/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/namithgt17/namithgt17/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/namithgt17/namithgt17/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">A tiny tool that does one thing well.</p>
