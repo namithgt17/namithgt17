@@ -15,15 +15,7 @@
         <img src="https://img.shields.io/badge/Location-Bengaluru-0ea5e9?style=flat-square&logo=googlemaps&logoColor=white" alt="Bengaluru">
         <a href="mailto:namithgt17@gmail.com"><img src="https://img.shields.io/badge/Email-namithgt17%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
       </p>
-      <h3>Tech Stack</h3>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-      </p>
+      
       <h3>Featured Projects</h3>
       <ul>
         <li><a href="https://github.com/namithgt17/Health-Jarvis"><strong>Health-Jarvis</strong></a> (<code>TypeScript</code>) — AI-powered health report analyzer that translates medical reports into simple language and generates health insights.</li>
